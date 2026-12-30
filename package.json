@@ -1,0 +1,26 @@
+{
+  "name": "aqa-advanced",
+  "version": "1.0.0",
+  "description": "",
+  "keywords": [
+    "Daria"
+  ],
+  "homepage": "https://github.com/daria-ua/aqa-advanced#readme",
+  "bugs": {
+    "url": "https://github.com/daria-ua/aqa-advanced/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/daria-ua/aqa-advanced.git"
+  },
+  "license": "ISC",
+  "author": "Daria",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "chalk": "^6.0.1"
+  }
+}
